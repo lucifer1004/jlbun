@@ -5,30 +5,30 @@
     "": {
       "name": "jlbun",
       "dependencies": {
-        "mkdirp": "latest",
-        "rimraf": "latest",
+        "mkdirp": "^3.0.1",
+        "rimraf": "^6.1.3",
       },
       "devDependencies": {
-        "@thi.ng/bench": "latest",
-        "@types/node": "latest",
-        "@typescript-eslint/eslint-plugin": "latest",
-        "@typescript-eslint/parser": "latest",
-        "bun-types": "latest",
-        "eslint": "latest",
-        "eslint-config-prettier": "latest",
-        "eslint-plugin-jsonc": "latest",
-        "eslint-plugin-prettier": "latest",
-        "eslint-plugin-simple-import-sort": "latest",
-        "globals": "latest",
-        "husky": "latest",
-        "lint-staged": "latest",
-        "prettier": "latest",
-        "rollup": "latest",
-        "rollup-plugin-dts": "latest",
-        "rollup-plugin-esbuild": "latest",
-        "typedoc": "latest",
-        "typedoc-plugin-katex": "latest",
-        "typescript": "latest",
+        "@thi.ng/bench": "^3.6.53",
+        "@types/node": "^25.9.2",
+        "@typescript-eslint/eslint-plugin": "^8.60.1",
+        "@typescript-eslint/parser": "^8.60.1",
+        "bun-types": "^1.3.14",
+        "eslint": "^10.4.1",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-jsonc": "^3.2.0",
+        "eslint-plugin-prettier": "^5.5.6",
+        "eslint-plugin-simple-import-sort": "^13.0.0",
+        "globals": "^17.6.0",
+        "husky": "^9.1.7",
+        "lint-staged": "^17.0.7",
+        "prettier": "^3.8.3",
+        "rollup": "^5.0.0",
+        "rollup-plugin-dts": "^6.4.1",
+        "rollup-plugin-esbuild": "^6.2.1",
+        "typedoc": "^0.28.19",
+        "typedoc-plugin-katex": "^0.1.2",
+        "typescript": "^6.0.3",
       },
     },
   },
@@ -127,55 +127,57 @@
 
     "@pkgr/core": ["@pkgr/core@0.3.6", "", {}, "sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA=="],
 
-    "@rollup/rollup-android-arm-eabi": ["@rollup/rollup-android-arm-eabi@4.61.1", "", { "os": "android", "cpu": "arm" }, "sha512-JnBB8MdXj45cajvTuO5FmPlvFVJRQgvrz1uSEl3NwqFnReAPGwb8EanbGi4z2nRaqLzjJSv5/JmycoTKlRZxHA=="],
+    "@rollup/rollup-android-arm-eabi": ["@rollup/rollup-android-arm-eabi@5.0.4", "", { "os": "android", "cpu": "arm" }, "sha512-uv2wFPFqcaSyR0kpX/ibCsBN4X0UXT/3/P2RsQLOeLzZDMQOwaU/V6NEzCu6zQMJow+y+LK77FassW95n5d18w=="],
 
-    "@rollup/rollup-android-arm64": ["@rollup/rollup-android-arm64@4.61.1", "", { "os": "android", "cpu": "arm64" }, "sha512-Jx2g7iSjw4AOT0HDPHM9RV3GNjRXwybWtSFZiZAYUTjUwjVrYIwq3kBf+LnhqJlzXFAqTAh2F7IGI+O568exPw=="],
+    "@rollup/rollup-android-arm64": ["@rollup/rollup-android-arm64@5.0.4", "", { "os": "android", "cpu": "arm64" }, "sha512-rbqObpGwBFweRjXYBoBATQLS094DAdGuqEoplBRP2JscQdMQD/mziqSL7TLDZ0KO6s2Wy50RLku7tWjxFwlqsA=="],
 
-    "@rollup/rollup-darwin-arm64": ["@rollup/rollup-darwin-arm64@4.61.1", "", { "os": "darwin", "cpu": "arm64" }, "sha512-0F1L/Z3Eqv8mT2n3dCpeO8GcTvHvVqkP5/t6DMsn0KzhYVcg+s7Ncl5DS8qjKYEeio6Az0Gt6nyBORay5qIlCA=="],
+    "@rollup/rollup-android-x64": ["@rollup/rollup-android-x64@5.0.4", "", { "os": "android", "cpu": "x64" }, "sha512-qEn7YwE0ThDPMo6qzFYPUn5zcqso2YOe8cpdaAcSOEWPl1kvVdm4CgOnWliGI9kRy/QIX2exqypwdThZh2M/2g=="],
 
-    "@rollup/rollup-darwin-x64": ["@rollup/rollup-darwin-x64@4.61.1", "", { "os": "darwin", "cpu": "x64" }, "sha512-qLttcH871ujY4YcVfUSShhOw+CsoTatYz8gRbHO7Bb92QH059/P0y5do1KMs41fY0BpD2x4AJH/gID0zFiqVKQ=="],
+    "@rollup/rollup-darwin-arm64": ["@rollup/rollup-darwin-arm64@5.0.4", "", { "os": "darwin", "cpu": "arm64" }, "sha512-4BwizOLkQww0KCXCBVZ00wWt3KTBdppQmfF9A6mtbtIW19HzskyyLBXi91eLidQ053+mMDmgCJd48K6IwJK7Vw=="],
 
-    "@rollup/rollup-freebsd-arm64": ["@rollup/rollup-freebsd-arm64@4.61.1", "", { "os": "freebsd", "cpu": "arm64" }, "sha512-fUI4RapGE0Oh3mb8mgfvC1O2nU1RpDZUKnDQm3xB1Ipg7C2wTs5Kstz7G2uWK99a8S2yTMq8/P4uycwNa0nJyw=="],
+    "@rollup/rollup-darwin-x64": ["@rollup/rollup-darwin-x64@5.0.4", "", { "os": "darwin", "cpu": "x64" }, "sha512-lc0Ws+6MEdewL0sQYcywu5Y3Gi1cfWc9Ge40hnuejAFsopyha/ZYDxb1AD+HZ2mgT58PcJ5ktOLyarcHS78aIA=="],
 
-    "@rollup/rollup-freebsd-x64": ["@rollup/rollup-freebsd-x64@4.61.1", "", { "os": "freebsd", "cpu": "x64" }, "sha512-H5YrdvJaDtI/U9/emrD4b++xkvp3y/JvOe4rizHbxvkyMfRS/CiRYdji+Pl8D0brEaNFWUh1drQxgAGIl6Xudw=="],
+    "@rollup/rollup-freebsd-arm64": ["@rollup/rollup-freebsd-arm64@5.0.4", "", { "os": "freebsd", "cpu": "arm64" }, "sha512-fdCe2sP9mHXVuEQ75rpqH2oEYynXlQVMCUqA4QMEcEGczuYP0lgy0YbYX0GBg8hunnL+rWaOZJK66TWc9rjkdQ=="],
 
-    "@rollup/rollup-linux-arm-gnueabihf": ["@rollup/rollup-linux-arm-gnueabihf@4.61.1", "", { "os": "linux", "cpu": "arm" }, "sha512-Q8CBCCQtDFrYtXoeUXSrnFXKOnyUhx6bz+SkL6A0E7V8kAiCJ5pamq1WtbfpVGhR5TSpXY6ak3avmDc5fHTyJA=="],
+    "@rollup/rollup-freebsd-x64": ["@rollup/rollup-freebsd-x64@5.0.4", "", { "os": "freebsd", "cpu": "x64" }, "sha512-1keq6AnuPYcQVeoAzejZiSJmEmATx6lukXizHlJnHj2LxcyIgIBLif/BZ8ZtyMDi5DP/8/nWgGHWfPOv/Kxq7Q=="],
 
-    "@rollup/rollup-linux-arm-musleabihf": ["@rollup/rollup-linux-arm-musleabihf@4.61.1", "", { "os": "linux", "cpu": "arm" }, "sha512-nwnhk1581l0FBVellGcVCAT0Oi06onEA3WB53sf01VO3I0UPBkMH9sXONYME2K0ovXcNayJfNtHfm6mpJElatQ=="],
+    "@rollup/rollup-linux-arm-gnueabihf": ["@rollup/rollup-linux-arm-gnueabihf@5.0.4", "", { "os": "linux", "cpu": "arm", "libc": "glibc" }, "sha512-isX3HUZw14kFA2JZhZLdU32jtzmdNaVapgPA0WuvdF9ZLU3Xi/kZLw1WUW8WPxczOlqzU/Ip88wP7/1/O+Yuvg=="],
 
-    "@rollup/rollup-linux-arm64-gnu": ["@rollup/rollup-linux-arm64-gnu@4.61.1", "", { "os": "linux", "cpu": "arm64" }, "sha512-x5Xr49hwt3hdW75UOZm3395YwwzPyauktslv29KpWL/T+vVAzoT3azLcTWv0eMciBNrx+DYjH4paehHoLpPvpg=="],
+    "@rollup/rollup-linux-arm-musleabihf": ["@rollup/rollup-linux-arm-musleabihf@5.0.4", "", { "os": "linux", "cpu": "arm", "libc": "musl" }, "sha512-AW73lYQrdQ1MhvTCJrOHz7SZXFGUp2xT3ZwFBtsEk0SQefESYi9SUI9FYb7HPB0Bftef6xcAtjdd3RhQfW+H2Q=="],
 
-    "@rollup/rollup-linux-arm64-musl": ["@rollup/rollup-linux-arm64-musl@4.61.1", "", { "os": "linux", "cpu": "arm64" }, "sha512-unMS3H73DpaoPyyEVPjGKleM/s0mkmsauTENpw4INQY8y4+IuLNjkueQ5QCtC0D3N38Y38yhAU8OoZ20S2Tm6w=="],
+    "@rollup/rollup-linux-arm64-gnu": ["@rollup/rollup-linux-arm64-gnu@5.0.4", "", { "os": "linux", "cpu": "arm64", "libc": "glibc" }, "sha512-Q6gcQZ4SItgl1o6f41wUJc+72/mTearpgeIpZoazH+MRL1c2TwqTl6fVjSYI2+fp/lA8LfpZzu3J9bAC4G+mGw=="],
 
-    "@rollup/rollup-linux-loong64-gnu": ["@rollup/rollup-linux-loong64-gnu@4.61.1", "", { "os": "linux", "cpu": "none" }, "sha512-zNZzGRnAhwjFEYmvphJRV5XaQGjs62cCmeYYHUT//NbvEnHauw+I85nGG+SiVg5ld4GX8D1IbKIX+ozITQnhMQ=="],
+    "@rollup/rollup-linux-arm64-musl": ["@rollup/rollup-linux-arm64-musl@5.0.4", "", { "os": "linux", "cpu": "arm64", "libc": "musl" }, "sha512-iQ5LCvJP2MvNwcnVq1Nfs/D1A6xfeLzvCiRAJS7KnwDAKy853MjaVx53Qc0d7TGQbQ+Qm+YcYf7IfBdxz/M0SA=="],
 
-    "@rollup/rollup-linux-loong64-musl": ["@rollup/rollup-linux-loong64-musl@4.61.1", "", { "os": "linux", "cpu": "none" }, "sha512-LdpWGL8X209B2SIvWjqlc8VZgM6PKfontSerGepuldQmHYrAOtnMCXeJkxXGbC+PPZVOuu5czJo7fNV6aeW8rQ=="],
+    "@rollup/rollup-linux-loong64-gnu": ["@rollup/rollup-linux-loong64-gnu@5.0.4", "", { "os": "linux", "cpu": "none", "libc": "glibc" }, "sha512-3JP3qsDYY/tr8lPAN8PVDj/v2sUwkmPjk/nScWfWQq2ZMkbPAmfpAPjsFmWGaZZ7HT0UzNRPigQDlt/Q+mRgiQ=="],
 
-    "@rollup/rollup-linux-ppc64-gnu": ["@rollup/rollup-linux-ppc64-gnu@4.61.1", "", { "os": "linux", "cpu": "ppc64" }, "sha512-EC5kTtNaNGOmbMGqar8dvJy6y/hg99GAwjfBz++pxZhQATXGcRjd6c5en5wcbru0vkRmiMGsQKdMJOOf6sza4g=="],
+    "@rollup/rollup-linux-loong64-musl": ["@rollup/rollup-linux-loong64-musl@5.0.4", "", { "os": "linux", "cpu": "none", "libc": "musl" }, "sha512-2M4Pd2jE8u8gCyfpNF2GyIdf2Z3KtxhPMHhroElZ4LD23u4frMv/G8UYsmxX2RPb5totVncMXdu47ks8rM/iCg=="],
 
-    "@rollup/rollup-linux-ppc64-musl": ["@rollup/rollup-linux-ppc64-musl@4.61.1", "", { "os": "linux", "cpu": "ppc64" }, "sha512-8hiwp6D4acEcNK78I4rP0/XtS1sknWIAMJBPdR4l6zUtyTm5KiTDr5bXmWt4foY7nAN7AThDHgkLIEZOWKbzWw=="],
+    "@rollup/rollup-linux-ppc64-gnu": ["@rollup/rollup-linux-ppc64-gnu@5.0.4", "", { "os": "linux", "cpu": "ppc64", "libc": "glibc" }, "sha512-2DiEBrGxQWVCuxTMe7vkhFJOcC6/6cIszAzoDCDA4GnMZLWiSk6jedh1XyL1S4XYXUUfPkeQz2xKjy1Ry2fD4A=="],
 
-    "@rollup/rollup-linux-riscv64-gnu": ["@rollup/rollup-linux-riscv64-gnu@4.61.1", "", { "os": "linux", "cpu": "none" }, "sha512-10dh/h/BqA7DuMPWSxkR8uks18FRwnwOEqr5zOTEl+NOwP/OMzKX8OFR/Of9xxDA7D5qef1Nzar5WDD2kCCr1g=="],
+    "@rollup/rollup-linux-ppc64-musl": ["@rollup/rollup-linux-ppc64-musl@5.0.4", "", { "os": "linux", "cpu": "ppc64", "libc": "musl" }, "sha512-+5QfPai6U8WTBpS5BzVUhJ9IVRDyLmI94sQAGV2gcb+UouCw2ehgE+pVbB1q9CPNpJomTYIfUxS+ZK7p167+pg=="],
 
-    "@rollup/rollup-linux-riscv64-musl": ["@rollup/rollup-linux-riscv64-musl@4.61.1", "", { "os": "linux", "cpu": "none" }, "sha512-YKJ5lg35DP17gcAOggnihe+APw9HLyj1Xn7gsmGumBJAUDa6NGXNixJzmkWLhcK9TOuuyQjdamzvJefkO7qHZQ=="],
+    "@rollup/rollup-linux-riscv64-gnu": ["@rollup/rollup-linux-riscv64-gnu@5.0.4", "", { "os": "linux", "cpu": "none", "libc": "glibc" }, "sha512-MzsTqFKWWNtrk3ZmCAfI0bNbttfex+iVYBDP7ubeDTtgms+P27anXZ/2C3jC5M1wuQanO9N+baHX2qU3rRzeww=="],
 
-    "@rollup/rollup-linux-s390x-gnu": ["@rollup/rollup-linux-s390x-gnu@4.61.1", "", { "os": "linux", "cpu": "s390x" }, "sha512-Mlil5G2Jj6a7B3LWGctg+XPL9vdXYuzCtNXfxOQ0nPjc2m6ueUktocPGH9bnAM0bNRKb/bAWTujUU7IJQdQA+g=="],
+    "@rollup/rollup-linux-riscv64-musl": ["@rollup/rollup-linux-riscv64-musl@5.0.4", "", { "os": "linux", "cpu": "none", "libc": "musl" }, "sha512-GWXO31OWgv/BWSN0vRgXBRS+8DHqcT37+FWxHWMWQtcpwHwbSOvVMP0tvKF1pFMyksIFhXDQzz+m+W7FBjnqrA=="],
 
-    "@rollup/rollup-linux-x64-gnu": ["@rollup/rollup-linux-x64-gnu@4.61.1", "", { "os": "linux", "cpu": "x64" }, "sha512-bVWIOIk6pV01p4CdUbPP7CJ/434z+OooYjDuFcR+44N35YvKUC66G8MGnvcWx5mWKW3g61J+t74l3Kj15Kwn2Q=="],
+    "@rollup/rollup-linux-s390x-gnu": ["@rollup/rollup-linux-s390x-gnu@5.0.4", "", { "os": "linux", "cpu": "s390x", "libc": "glibc" }, "sha512-k6iyDvkFbT5cvSsIK60e3ptKdIvqdvt8yCMx3t2ruAsdAgHxUGkG9sGiA8EDvkACha8Ioeca03pwC0uYqLijXA=="],
 
-    "@rollup/rollup-linux-x64-musl": ["@rollup/rollup-linux-x64-musl@4.61.1", "", { "os": "linux", "cpu": "x64" }, "sha512-qy5pBvZbqNFheBz61R1rzsezjm0J7O2oNGoWtGoY89SZYLUfxAJTBAqDChqAIdB4rCiIbi9nF7yZ83GnNiLwSw=="],
+    "@rollup/rollup-linux-x64-gnu": ["@rollup/rollup-linux-x64-gnu@5.0.4", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-/f+2cN4jT268l5ufKnoLAWQBWOqFUmAhz7FfNmIOp5PFC2cjlQ+8ZcldrYHq/M9LXTnLpZbM9JkYRlS1dibvNw=="],
 
-    "@rollup/rollup-openbsd-x64": ["@rollup/rollup-openbsd-x64@4.61.1", "", { "os": "openbsd", "cpu": "x64" }, "sha512-E83TXjI4zm0+5f2qO+UOudaCYIhYwpJ5jq6YCZNIZ+6CbfhKrkAGezeiASBL9ElxAxFsRS9ZhESv8mfnj6TKeg=="],
+    "@rollup/rollup-linux-x64-musl": ["@rollup/rollup-linux-x64-musl@5.0.4", "", { "os": "linux", "cpu": "x64", "libc": "musl" }, "sha512-krff9F4zf9PF1FTkb4suIkTY2p2IRh9pLmtsnZGLSLrwu595u847MSwPKySuoWOKtGV5qkoIeNnmqRf3+aK/Uw=="],
 
-    "@rollup/rollup-openharmony-arm64": ["@rollup/rollup-openharmony-arm64@4.61.1", "", { "os": "none", "cpu": "arm64" }, "sha512-fbWnKqVkjrJN38vNe3ahkbk6iejS/3b0Nt7EEtPpE6RBacZcGXNKbzfHN3GUUlXOPghUg0j6XUGrtjX9z1sIvA=="],
+    "@rollup/rollup-openbsd-x64": ["@rollup/rollup-openbsd-x64@5.0.4", "", { "os": "openbsd", "cpu": "x64" }, "sha512-cQfWN+UqDQ0XZJtpoouEhs6gH/SLGFZp5wmUXpDFtZK7HSIRrgDjK1JkxF08KWJi3bySDtk3DAzXxhLYnpqLzQ=="],
 
-    "@rollup/rollup-win32-arm64-msvc": ["@rollup/rollup-win32-arm64-msvc@4.61.1", "", { "os": "win32", "cpu": "arm64" }, "sha512-ArMl38iVAbk0New1ogihQNY6iphLi4ZaRsa037gUzv5yeKPY8TD3Dmy4x2RNC1VztU/uqm+G+/RwFrSka3Oy2g=="],
+    "@rollup/rollup-openharmony-arm64": ["@rollup/rollup-openharmony-arm64@5.0.4", "", { "os": "none", "cpu": "arm64" }, "sha512-rW96nwPpHB+MhetuRLbgp4scmm5q8bBLduXFihK0B17QUlyZ8AxFgQ/SMCCHqUTJ3KxcFqUSI5EW/nOnKuHYrQ=="],
 
-    "@rollup/rollup-win32-ia32-msvc": ["@rollup/rollup-win32-ia32-msvc@4.61.1", "", { "os": "win32", "cpu": "ia32" }, "sha512-0mYtjHS9ucAbcATycCNK9IGBk/cCe/ma7EmSLGZdsxnOA8cjRIyU04wDpVAD9NiOfLUR9KTxdiO53uOkherqjQ=="],
+    "@rollup/rollup-win32-arm64-msvc": ["@rollup/rollup-win32-arm64-msvc@5.0.4", "", { "os": "win32", "cpu": "arm64" }, "sha512-+cIKgEzrCcC6SWv4DJuo8s+Rel6eRsV2Gt2ID19bj033/ZEVAVsUzYCnFhrP4j58YAyjaLJbgeKjmaeORY7AJw=="],
 
-    "@rollup/rollup-win32-x64-gnu": ["@rollup/rollup-win32-x64-gnu@4.61.1", "", { "os": "win32", "cpu": "x64" }, "sha512-gK1iCEPfpoSG9wfBihXxvBMi8ZfcWffYkEsC/Eih+iFENTaewvNcrEQ69lIOWYO5pePHKLHHO7nq5AILGO/HQQ=="],
+    "@rollup/rollup-win32-ia32-msvc": ["@rollup/rollup-win32-ia32-msvc@5.0.4", "", { "os": "win32", "cpu": "ia32" }, "sha512-mNAukqfFIuQVCRNseqw7O16VPDAfXk3VzoH7eiVNygdvfoqCHGqRp9+NThXIQ3Qp1IXLkTZRt7SLuYv1HKMUpg=="],
 
-    "@rollup/rollup-win32-x64-msvc": ["@rollup/rollup-win32-x64-msvc@4.61.1", "", { "os": "win32", "cpu": "x64" }, "sha512-X+zaP2x+j4RXGfbp/seSoRHWnPxzApilDszisZxbYH5C/jTxFhCtDNdPGZb9lJyYPs24wGxruPF7Y+sIXt9Gzw=="],
+    "@rollup/rollup-win32-x64-gnu": ["@rollup/rollup-win32-x64-gnu@5.0.4", "", { "os": "win32", "cpu": "x64" }, "sha512-OsCBG91jOUiwMvGFPaUBj37HEbMY1k7dq1/NakfIdlcmsAuBbg3m0YEQ+WRpEi8D0Z+ngnp1TIEXUsYjgr8jrw=="],
+
+    "@rollup/rollup-win32-x64-msvc": ["@rollup/rollup-win32-x64-msvc@5.0.4", "", { "os": "win32", "cpu": "x64" }, "sha512-Yd+4bgoWjmhtlCVXBW+Jx8WQkpMCpqD7aPbRlVkp3bZnvsQp9+ln/jK/YILQ9UglUX/2l5G48DeZH3lojJOYCw=="],
 
     "@shikijs/engine-oniguruma": ["@shikijs/engine-oniguruma@3.23.0", "", { "dependencies": { "@shikijs/types": "3.23.0", "@shikijs/vscode-textmate": "^10.0.2" } }, "sha512-1nWINwKXxKKLqPibT5f4pAFLej9oZzQTsby8942OTlsJzOBZ0MWKiwzMsd+jhzu8YPCHAswGnnN1YtQfirL35g=="],
 
@@ -317,8 +319,6 @@
 
     "flatted": ["flatted@3.3.3", "", {}, "sha512-GX+ysw4PBCz0PzosHDepZGANEuFCMLrnRTiEy9McGjmkCQYwRq4A/X786G/fjM/+OjsWSU1ZrY5qyARZmO/uwg=="],
 
-    "fsevents": ["fsevents@2.3.3", "", { "os": "darwin" }, "sha512-5xoDfX+fL7faATnagmWPpbFtwh/R77WmMMqqHGS65C3vvB0YHrgF+B1YmZ3441tMj5n63k0212XNoJwzlhffQw=="],
-
     "get-east-asian-width": ["get-east-asian-width@1.6.0", "", {}, "sha512-QRbvDIbx6YklUe6RxeTeleMR0yv3cYH6PsPZHcnVn7xv7zO1BHN8r0XETu8n6Ye3Q+ahtSarc3WgtNWmehIBfA=="],
 
     "get-tsconfig": ["get-tsconfig@4.13.0", "", { "dependencies": { "resolve-pkg-maps": "^1.0.0" } }, "sha512-1VKTZJCwBrvbd+Wn3AOgQP/2Av+TfTCOlE4AcRJE72W1ksZXbAx8PPBR9RzgTeSPzlPMHrbANMH3LbltH73wxQ=="],
@@ -429,7 +429,7 @@
 
     "rimraf": ["rimraf@6.1.3", "", { "dependencies": { "glob": "^13.0.3", "package-json-from-dist": "^1.0.1" }, "bin": { "rimraf": "dist/esm/bin.mjs" } }, "sha512-LKg+Cr2ZF61fkcaK1UdkH2yEBBKnYjTyWzTJT6KNPcSPaiT7HSdhtMXQuN5wkTX0Xu72KQ1l8S42rlmexS2hSA=="],
 
-    "rollup": ["rollup@4.61.1", "", { "dependencies": { "@types/estree": "1.0.9" }, "optionalDependencies": { "@rollup/rollup-android-arm-eabi": "4.61.1", "@rollup/rollup-android-arm64": "4.61.1", "@rollup/rollup-darwin-arm64": "4.61.1", "@rollup/rollup-darwin-x64": "4.61.1", "@rollup/rollup-freebsd-arm64": "4.61.1", "@rollup/rollup-freebsd-x64": "4.61.1", "@rollup/rollup-linux-arm-gnueabihf": "4.61.1", "@rollup/rollup-linux-arm-musleabihf": "4.61.1", "@rollup/rollup-linux-arm64-gnu": "4.61.1", "@rollup/rollup-linux-arm64-musl": "4.61.1", "@rollup/rollup-linux-loong64-gnu": "4.61.1", "@rollup/rollup-linux-loong64-musl": "4.61.1", "@rollup/rollup-linux-ppc64-gnu": "4.61.1", "@rollup/rollup-linux-ppc64-musl": "4.61.1", "@rollup/rollup-linux-riscv64-gnu": "4.61.1", "@rollup/rollup-linux-riscv64-musl": "4.61.1", "@rollup/rollup-linux-s390x-gnu": "4.61.1", "@rollup/rollup-linux-x64-gnu": "4.61.1", "@rollup/rollup-linux-x64-musl": "4.61.1", "@rollup/rollup-openbsd-x64": "4.61.1", "@rollup/rollup-openharmony-arm64": "4.61.1", "@rollup/rollup-win32-arm64-msvc": "4.61.1", "@rollup/rollup-win32-ia32-msvc": "4.61.1", "@rollup/rollup-win32-x64-gnu": "4.61.1", "@rollup/rollup-win32-x64-msvc": "4.61.1", "fsevents": "~2.3.2" }, "bin": { "rollup": "dist/bin/rollup" } }, "sha512-I4KW6iuRpuu2uHBLraZ1wNZe0DP7lnRha+VJ9tNaYVaVgKhW0aI3h4RYnoRPeql0flHm/Co55b7snEDcOfOJrA=="],
+    "rollup": ["rollup@5.0.4", "", { "optionalDependencies": { "@rollup/rollup-android-arm-eabi": "5.0.4", "@rollup/rollup-android-arm64": "5.0.4", "@rollup/rollup-android-x64": "5.0.4", "@rollup/rollup-darwin-arm64": "5.0.4", "@rollup/rollup-darwin-x64": "5.0.4", "@rollup/rollup-freebsd-arm64": "5.0.4", "@rollup/rollup-freebsd-x64": "5.0.4", "@rollup/rollup-linux-arm-gnueabihf": "5.0.4", "@rollup/rollup-linux-arm-musleabihf": "5.0.4", "@rollup/rollup-linux-arm64-gnu": "5.0.4", "@rollup/rollup-linux-arm64-musl": "5.0.4", "@rollup/rollup-linux-loong64-gnu": "5.0.4", "@rollup/rollup-linux-loong64-musl": "5.0.4", "@rollup/rollup-linux-ppc64-gnu": "5.0.4", "@rollup/rollup-linux-ppc64-musl": "5.0.4", "@rollup/rollup-linux-riscv64-gnu": "5.0.4", "@rollup/rollup-linux-riscv64-musl": "5.0.4", "@rollup/rollup-linux-s390x-gnu": "5.0.4", "@rollup/rollup-linux-x64-gnu": "5.0.4", "@rollup/rollup-linux-x64-musl": "5.0.4", "@rollup/rollup-openbsd-x64": "5.0.4", "@rollup/rollup-openharmony-arm64": "5.0.4", "@rollup/rollup-win32-arm64-msvc": "5.0.4", "@rollup/rollup-win32-ia32-msvc": "5.0.4", "@rollup/rollup-win32-x64-gnu": "5.0.4", "@rollup/rollup-win32-x64-msvc": "5.0.4" }, "bin": { "rollup": "dist/bin/rollup" } }, "sha512-LvXM5v6wxHfo8G6b2Rc67UgXuieiTNE+8zafJlflFL1Eln4x3WsvyHSWgsiXfm6cBCgbG3z8paIVMxS0ejylPg=="],
 
     "rollup-plugin-dts": ["rollup-plugin-dts@6.4.1", "", { "dependencies": { "@jridgewell/remapping": "^2.3.5", "@jridgewell/sourcemap-codec": "^1.5.5", "convert-source-map": "^2.0.0", "magic-string": "^0.30.21" }, "optionalDependencies": { "@babel/code-frame": "^7.29.0" }, "peerDependencies": { "rollup": "^3.29.4 || ^4", "typescript": "^4.5 || ^5.0 || ^6.0" } }, "sha512-l//F3Zf7ID5GoOfLfD8kroBjQKEKpy1qfhtAdnpibFZMffPaylrg1CoDC2vGkPeTeyxUe4bVFCln2EFuL7IGGg=="],
 
